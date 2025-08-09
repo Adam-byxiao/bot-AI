@@ -1,0 +1,77 @@
+{
+  "meeting_info": {
+    "type": "每日站会",
+    "title": "每日站会 - 项目进度同步",
+    "participants": [
+      "张经理",
+      "李工程师",
+      "王设计师",
+      "陈测试员"
+    ],
+    "duration": "20分钟"
+  },
+  "audio_files": [
+    {
+      "speaker": "张经理",
+      "content": "大家早上好，我们开始今天的站会。李工程师，你先说说昨天的进展。",
+      "timestamp": "09:00",
+      "audio_file": "meeting_audio/张经理_09_00.mp3"
+    },
+    {
+      "speaker": "李工程师",
+      "content": "好的，我昨天完成了用户登录模块的开发，已经提交了代码。今天计划开始开发用户权限管理功能。",
+      "timestamp": "09:01",
+      "audio_file": "meeting_audio/李工程师_09_01.mp3"
+    },
+    {
+      "speaker": "王设计师",
+      "content": "我昨天完成了首页的UI设计稿，已经发给前端团队了。今天需要设计用户管理页面的界面。",
+      "timestamp": "09:02",
+      "audio_file": "meeting_audio/王设计师_09_02.mp3"
+    },
+    {
+      "speaker": "陈测试员",
+      "content": "我昨天测试了登录功能，发现了一个小bug，已经反馈给开发团队了。今天继续测试其他功能模块。",
+      "timestamp": "09:03",
+      "audio_file": "meeting_audio/陈测试员_09_03.mp3"
+    },
+    {
+      "speaker": "张经理",
+      "content": "很好，大家进度都不错。有什么阻碍需要我协助解决的吗？",
+      "timestamp": "09:04",
+      "audio_file": "meeting_audio/张经理_09_04.mp3"
+    },
+    {
+      "speaker": "李工程师",
+      "content": "我需要了解一下权限管理的具体需求，可能需要和产品经理沟通一下。",
+      "timestamp": "09:05",
+      "audio_file": "meeting_audio/李工程师_09_05.mp3"
+    },
+    {
+      "speaker": "张经理",
+      "content": "好的，我下午安排一下会议。还有其他问题吗？",
+      "timestamp": "09:06",
+      "audio_file": "meeting_audio/张经理_09_06.mp3"
+    },
+    {
+      "speaker": "王设计师",
+      "content": "没有其他问题了。",
+      "timestamp": "09:07",
+      "audio_file": "meeting_audio/王设计师_09_07.mp3"
+    },
+    {
+      "speaker": "陈测试员",
+      "content": "我也没问题。",
+      "timestamp": "09:08",
+      "audio_file": "meeting_audio/陈测试员_09_08.mp3"
+    },
+    {
+      "speaker": "张经理",
+      "content": "好的，那今天的站会就到这里，大家继续工作。",
+      "timestamp": "09:09",
+      "audio_file": "meeting_audio/张经理_09_09.mp3"
+    }
+  ],
+  "generated_at": "2025-08-08T17:23:08.216832",
+  "simulation_mode": true
+}

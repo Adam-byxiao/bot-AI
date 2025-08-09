@@ -1,0 +1,77 @@
+会议内容汇总报告
+生成时间：2025-08-08 17:23:07
+
+============================================================
+
+
+📋 每日站会
+├── 描述：团队成员每日快速同步工作进度和遇到的问题
+├── 时长：15-30分钟
+├── 参与人数：3-8人
+├── 关键话题：昨日完成, 今日计划, 遇到的阻碍
+├── 原始数据：meeting_content/daily_standup_meeting.json
+└── 格式化文件：meeting_content/daily_standup_formatted.txt
+
+
+📋 项目评审会
+├── 描述：对项目进展进行阶段性评审和讨论
+├── 时长：60-90分钟
+├── 参与人数：5-12人
+├── 关键话题：项目进度, 风险评估, 资源分配, 下一步计划
+├── 原始数据：meeting_content/project_review_meeting.json
+└── 格式化文件：meeting_content/project_review_formatted.txt
+
+
+📋 头脑风暴会
+├── 描述：团队集思广益，讨论新想法和解决方案
+├── 时长：45-60分钟
+├── 参与人数：4-10人
+├── 关键话题：问题分析, 创意提出, 方案讨论, 可行性评估
+├── 原始数据：meeting_content/brainstorming_meeting.json
+└── 格式化文件：meeting_content/brainstorming_formatted.txt
+
+
+📋 客户会议
+├── 描述：与客户进行需求讨论、方案展示或项目汇报
+├── 时长：60-120分钟
+├── 参与人数：3-8人
+├── 关键话题：需求确认, 方案展示, 问题解答, 后续安排
+├── 原始数据：meeting_content/client_meeting_meeting.json
+└── 格式化文件：meeting_content/client_meeting_formatted.txt
+
+
+📋 技术讨论会
+├── 描述：技术团队讨论技术方案、架构设计或技术难题
+├── 时长：45-90分钟
+├── 参与人数：3-8人
+├── 关键话题：技术方案, 架构设计, 技术选型, 实现细节
+├── 原始数据：meeting_content/technical_discussion_meeting.json
+└── 格式化文件：meeting_content/technical_discussion_formatted.txt
+
+
+📋 规划会议
+├── 描述：制定项目计划、目标设定或战略规划
+├── 时长：90-180分钟
+├── 参与人数：5-15人
+├── 关键话题：目标设定, 计划制定, 资源分配, 时间安排
+├── 原始数据：meeting_content/planning_meeting_meeting.json
+└── 格式化文件：meeting_content/planning_meeting_formatted.txt
+
+
+📋 回顾会议
+├── 描述：项目结束后进行经验总结和教训学习
+├── 时长：60-90分钟
+├── 参与人数：4-10人
+├── 关键话题：成功经验, 问题分析, 改进建议, 行动计划
+├── 原始数据：meeting_content/retrospective_meeting.json
+└── 格式化文件：meeting_content/retrospective_formatted.txt
+
+
+📋 培训会议
+├── 描述：团队成员技能培训或知识分享
+├── 时长：60-120分钟
+├── 参与人数：5-20人
+├── 关键话题：知识讲解, 技能演示, 互动讨论, 实践练习
+├── 原始数据：meeting_content/training_session_meeting.json
+└── 格式化文件：meeting_content/training_session_formatted.txt
+

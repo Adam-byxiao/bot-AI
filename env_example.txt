@@ -1,0 +1,11 @@
+# LangChain会议测试Agent环境变量配置
+
+# OpenAI API配置
+OPENAI_API_KEY=your_openai_api_key_here
+
+# ElevenLabs API配置（用于音频生成）
+ELEVENLABS_API_KEY=your_elevenlabs_api_key_here
+
+# 其他配置
+SIMULATION_MODE=true
+LOG_LEVEL=INFO 

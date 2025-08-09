@@ -1,0 +1,78 @@
+{
+  "meeting_info": {
+    "type": "项目评审会",
+    "title": "项目评审会 - 智能会议设备开发进度评审",
+    "participants": [
+      "项目经理",
+      "技术负责人",
+      "产品经理",
+      "测试负责人",
+      "UI设计师"
+    ],
+    "duration": "75分钟"
+  },
+  "audio_files": [
+    {
+      "speaker": "项目经理",
+      "content": "欢迎大家参加今天的项目评审会。我们主要讨论智能会议设备的开发进度。",
+      "timestamp": "14:00",
+      "audio_file": "meeting_audio/项目经理_14_00.mp3"
+    },
+    {
+      "speaker": "技术负责人",
+      "content": "硬件部分已经完成80%，音视频模块测试通过，AI模块集成进度良好。",
+      "timestamp": "14:05",
+      "audio_file": "meeting_audio/技术负责人_14_05.mp3"
+    },
+    {
+      "speaker": "产品经理",
+      "content": "用户反馈显示界面需要优化，特别是会议纪要的展示方式。",
+      "timestamp": "14:15",
+      "audio_file": "meeting_audio/产品经理_14_15.mp3"
+    },
+    {
+      "speaker": "UI设计师",
+      "content": "我已经重新设计了会议纪要界面，增加了实时编辑功能。",
+      "timestamp": "14:25",
+      "audio_file": "meeting_audio/UI设计师_14_25.mp3"
+    },
+    {
+      "speaker": "测试负责人",
+      "content": "目前发现3个关键bug，主要是语音识别准确率问题。",
+      "timestamp": "14:35",
+      "audio_file": "meeting_audio/测试负责人_14_35.mp3"
+    },
+    {
+      "speaker": "技术负责人",
+      "content": "我们正在优化语音识别算法，预计下周能解决这个问题。",
+      "timestamp": "14:45",
+      "audio_file": "meeting_audio/技术负责人_14_45.mp3"
+    },
+    {
+      "speaker": "项目经理",
+      "content": "好的，大家还有什么问题需要讨论的吗？",
+      "timestamp": "14:55",
+      "audio_file": "meeting_audio/项目经理_14_55.mp3"
+    },
+    {
+      "speaker": "产品经理",
+      "content": "建议增加一个会议总结功能，自动生成会议要点。",
+      "timestamp": "15:00",
+      "audio_file": "meeting_audio/产品经理_15_00.mp3"
+    },
+    {
+      "speaker": "技术负责人",
+      "content": "这个功能我们已经在开发中，预计下个版本发布。",
+      "timestamp": "15:05",
+      "audio_file": "meeting_audio/技术负责人_15_05.mp3"
+    },
+    {
+      "speaker": "项目经理",
+      "content": "很好，今天的评审会就到这里，大家继续推进项目。",
+      "timestamp": "15:10",
+      "audio_file": "meeting_audio/项目经理_15_10.mp3"
+    }
+  ],
+  "generated_at": "2025-08-08T17:23:08.239832",
+  "simulation_mode": true
+}

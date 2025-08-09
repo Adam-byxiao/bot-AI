@@ -1,0 +1,331 @@
+{
+  "total_files": 54,
+  "generated_at": "2025-08-08T17:23:08.260831",
+  "simulation_mode": true,
+  "files": [
+    {
+      "speaker": "产品经理",
+      "content": "今天我们讨论智能会议设备的新功能创意，大家有什么想法？",
+      "timestamp": "10:00",
+      "audio_file": "meeting_audio/产品经理_10_00.mp3"
+    },
+    {
+      "speaker": "技术专家",
+      "content": "我建议增加实时翻译功能，支持多语言会议。",
+      "timestamp": "10:05",
+      "audio_file": "meeting_audio/技术专家_10_05.mp3"
+    },
+    {
+      "speaker": "用户体验设计师",
+      "content": "可以考虑增加手势控制功能，让会议操作更直观。",
+      "timestamp": "10:15",
+      "audio_file": "meeting_audio/用户体验设计师_10_15.mp3"
+    },
+    {
+      "speaker": "市场分析师",
+      "content": "根据市场调研，用户最需要的是会议效率提升功能。",
+      "timestamp": "10:25",
+      "audio_file": "meeting_audio/市场分析师_10_25.mp3"
+    },
+    {
+      "speaker": "技术专家",
+      "content": "我们可以开发智能会议助手，自动安排会议时间。",
+      "timestamp": "10:35",
+      "audio_file": "meeting_audio/技术专家_10_35.mp3"
+    },
+    {
+      "speaker": "用户体验设计师",
+      "content": "还可以增加情绪分析功能，了解参会者的参与度。",
+      "timestamp": "10:45",
+      "audio_file": "meeting_audio/用户体验设计师_10_45.mp3"
+    },
+    {
+      "speaker": "产品经理",
+      "content": "这些想法都很好，我们优先考虑技术可行性高的功能。",
+      "timestamp": "10:55",
+      "audio_file": "meeting_audio/产品经理_10_55.mp3"
+    },
+    {
+      "speaker": "市场分析师",
+      "content": "建议先做用户调研，确定最受欢迎的功能。",
+      "timestamp": "11:00",
+      "audio_file": "meeting_audio/市场分析师_11_00.mp3"
+    },
+    {
+      "speaker": "产品经理",
+      "content": "好的，我们下周安排用户调研，今天的头脑风暴会结束。",
+      "timestamp": "11:05",
+      "audio_file": "meeting_audio/产品经理_11_05.mp3"
+    },
+    {
+      "speaker": "主持人",
+      "content": "欢迎大家参加今天的客户会议。",
+      "timestamp": "开始",
+      "audio_file": "meeting_audio/主持人_开始.mp3"
+    },
+    {
+      "speaker": "参与者A",
+      "content": "我想分享一下我的想法。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者A_讨论中.mp3"
+    },
+    {
+      "speaker": "参与者B",
+      "content": "这个想法很有价值，我建议我们可以这样实施。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者B_讨论中.mp3"
+    },
+    {
+      "speaker": "参与者C",
+      "content": "我同意这个方案，我们可以开始执行了。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者C_讨论中.mp3"
+    },
+    {
+      "speaker": "主持人",
+      "content": "好的，今天的会议就到这里，感谢大家的参与。",
+      "timestamp": "结束",
+      "audio_file": "meeting_audio/主持人_结束.mp3"
+    },
+    {
+      "speaker": "张经理",
+      "content": "大家早上好，我们开始今天的站会。李工程师，你先说说昨天的进展。",
+      "timestamp": "09:00",
+      "audio_file": "meeting_audio/张经理_09_00.mp3"
+    },
+    {
+      "speaker": "李工程师",
+      "content": "好的，我昨天完成了用户登录模块的开发，已经提交了代码。今天计划开始开发用户权限管理功能。",
+      "timestamp": "09:01",
+      "audio_file": "meeting_audio/李工程师_09_01.mp3"
+    },
+    {
+      "speaker": "王设计师",
+      "content": "我昨天完成了首页的UI设计稿，已经发给前端团队了。今天需要设计用户管理页面的界面。",
+      "timestamp": "09:02",
+      "audio_file": "meeting_audio/王设计师_09_02.mp3"
+    },
+    {
+      "speaker": "陈测试员",
+      "content": "我昨天测试了登录功能，发现了一个小bug，已经反馈给开发团队了。今天继续测试其他功能模块。",
+      "timestamp": "09:03",
+      "audio_file": "meeting_audio/陈测试员_09_03.mp3"
+    },
+    {
+      "speaker": "张经理",
+      "content": "很好，大家进度都不错。有什么阻碍需要我协助解决的吗？",
+      "timestamp": "09:04",
+      "audio_file": "meeting_audio/张经理_09_04.mp3"
+    },
+    {
+      "speaker": "李工程师",
+      "content": "我需要了解一下权限管理的具体需求，可能需要和产品经理沟通一下。",
+      "timestamp": "09:05",
+      "audio_file": "meeting_audio/李工程师_09_05.mp3"
+    },
+    {
+      "speaker": "张经理",
+      "content": "好的，我下午安排一下会议。还有其他问题吗？",
+      "timestamp": "09:06",
+      "audio_file": "meeting_audio/张经理_09_06.mp3"
+    },
+    {
+      "speaker": "王设计师",
+      "content": "没有其他问题了。",
+      "timestamp": "09:07",
+      "audio_file": "meeting_audio/王设计师_09_07.mp3"
+    },
+    {
+      "speaker": "陈测试员",
+      "content": "我也没问题。",
+      "timestamp": "09:08",
+      "audio_file": "meeting_audio/陈测试员_09_08.mp3"
+    },
+    {
+      "speaker": "张经理",
+      "content": "好的，那今天的站会就到这里，大家继续工作。",
+      "timestamp": "09:09",
+      "audio_file": "meeting_audio/张经理_09_09.mp3"
+    },
+    {
+      "speaker": "主持人",
+      "content": "欢迎大家参加今天的规划会议。",
+      "timestamp": "开始",
+      "audio_file": "meeting_audio/主持人_开始.mp3"
+    },
+    {
+      "speaker": "参与者A",
+      "content": "我想分享一下我的想法。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者A_讨论中.mp3"
+    },
+    {
+      "speaker": "参与者B",
+      "content": "这个想法很有价值，我建议我们可以这样实施。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者B_讨论中.mp3"
+    },
+    {
+      "speaker": "参与者C",
+      "content": "我同意这个方案，我们可以开始执行了。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者C_讨论中.mp3"
+    },
+    {
+      "speaker": "主持人",
+      "content": "好的，今天的会议就到这里，感谢大家的参与。",
+      "timestamp": "结束",
+      "audio_file": "meeting_audio/主持人_结束.mp3"
+    },
+    {
+      "speaker": "项目经理",
+      "content": "欢迎大家参加今天的项目评审会。我们主要讨论智能会议设备的开发进度。",
+      "timestamp": "14:00",
+      "audio_file": "meeting_audio/项目经理_14_00.mp3"
+    },
+    {
+      "speaker": "技术负责人",
+      "content": "硬件部分已经完成80%，音视频模块测试通过，AI模块集成进度良好。",
+      "timestamp": "14:05",
+      "audio_file": "meeting_audio/技术负责人_14_05.mp3"
+    },
+    {
+      "speaker": "产品经理",
+      "content": "用户反馈显示界面需要优化，特别是会议纪要的展示方式。",
+      "timestamp": "14:15",
+      "audio_file": "meeting_audio/产品经理_14_15.mp3"
+    },
+    {
+      "speaker": "UI设计师",
+      "content": "我已经重新设计了会议纪要界面，增加了实时编辑功能。",
+      "timestamp": "14:25",
+      "audio_file": "meeting_audio/UI设计师_14_25.mp3"
+    },
+    {
+      "speaker": "测试负责人",
+      "content": "目前发现3个关键bug，主要是语音识别准确率问题。",
+      "timestamp": "14:35",
+      "audio_file": "meeting_audio/测试负责人_14_35.mp3"
+    },
+    {
+      "speaker": "技术负责人",
+      "content": "我们正在优化语音识别算法，预计下周能解决这个问题。",
+      "timestamp": "14:45",
+      "audio_file": "meeting_audio/技术负责人_14_45.mp3"
+    },
+    {
+      "speaker": "项目经理",
+      "content": "好的，大家还有什么问题需要讨论的吗？",
+      "timestamp": "14:55",
+      "audio_file": "meeting_audio/项目经理_14_55.mp3"
+    },
+    {
+      "speaker": "产品经理",
+      "content": "建议增加一个会议总结功能，自动生成会议要点。",
+      "timestamp": "15:00",
+      "audio_file": "meeting_audio/产品经理_15_00.mp3"
+    },
+    {
+      "speaker": "技术负责人",
+      "content": "这个功能我们已经在开发中，预计下个版本发布。",
+      "timestamp": "15:05",
+      "audio_file": "meeting_audio/技术负责人_15_05.mp3"
+    },
+    {
+      "speaker": "项目经理",
+      "content": "很好，今天的评审会就到这里，大家继续推进项目。",
+      "timestamp": "15:10",
+      "audio_file": "meeting_audio/项目经理_15_10.mp3"
+    },
+    {
+      "speaker": "主持人",
+      "content": "欢迎大家参加今天的回顾会议。",
+      "timestamp": "开始",
+      "audio_file": "meeting_audio/主持人_开始.mp3"
+    },
+    {
+      "speaker": "参与者A",
+      "content": "我想分享一下我的想法。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者A_讨论中.mp3"
+    },
+    {
+      "speaker": "参与者B",
+      "content": "这个想法很有价值，我建议我们可以这样实施。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者B_讨论中.mp3"
+    },
+    {
+      "speaker": "参与者C",
+      "content": "我同意这个方案，我们可以开始执行了。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者C_讨论中.mp3"
+    },
+    {
+      "speaker": "主持人",
+      "content": "好的，今天的会议就到这里，感谢大家的参与。",
+      "timestamp": "结束",
+      "audio_file": "meeting_audio/主持人_结束.mp3"
+    },
+    {
+      "speaker": "主持人",
+      "content": "欢迎大家参加今天的技术讨论会。",
+      "timestamp": "开始",
+      "audio_file": "meeting_audio/主持人_开始.mp3"
+    },
+    {
+      "speaker": "参与者A",
+      "content": "我想分享一下我的想法。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者A_讨论中.mp3"
+    },
+    {
+      "speaker": "参与者B",
+      "content": "这个想法很有价值，我建议我们可以这样实施。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者B_讨论中.mp3"
+    },
+    {
+      "speaker": "参与者C",
+      "content": "我同意这个方案，我们可以开始执行了。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者C_讨论中.mp3"
+    },
+    {
+      "speaker": "主持人",
+      "content": "好的，今天的会议就到这里，感谢大家的参与。",
+      "timestamp": "结束",
+      "audio_file": "meeting_audio/主持人_结束.mp3"
+    },
+    {
+      "speaker": "主持人",
+      "content": "欢迎大家参加今天的培训会议。",
+      "timestamp": "开始",
+      "audio_file": "meeting_audio/主持人_开始.mp3"
+    },
+    {
+      "speaker": "参与者A",
+      "content": "我想分享一下我的想法。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者A_讨论中.mp3"
+    },
+    {
+      "speaker": "参与者B",
+      "content": "这个想法很有价值，我建议我们可以这样实施。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者B_讨论中.mp3"
+    },
+    {
+      "speaker": "参与者C",
+      "content": "我同意这个方案，我们可以开始执行了。",
+      "timestamp": "讨论中",
+      "audio_file": "meeting_audio/参与者C_讨论中.mp3"
+    },
+    {
+      "speaker": "主持人",
+      "content": "好的，今天的会议就到这里，感谢大家的参与。",
+      "timestamp": "结束",
+      "audio_file": "meeting_audio/主持人_结束.mp3"
+    }
+  ]
+}

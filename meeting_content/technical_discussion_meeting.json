@@ -1,0 +1,40 @@
+{
+  "meeting_info": {
+    "type": "技术讨论会",
+    "title": "技术讨论会 - 示例会议",
+    "participants": [
+      "主持人",
+      "参与者A",
+      "参与者B",
+      "参与者C"
+    ],
+    "duration": "45-90分钟"
+  },
+  "conversation": [
+    {
+      "speaker": "主持人",
+      "content": "欢迎大家参加今天的技术讨论会。",
+      "timestamp": "开始"
+    },
+    {
+      "speaker": "参与者A",
+      "content": "我想分享一下我的想法。",
+      "timestamp": "讨论中"
+    },
+    {
+      "speaker": "参与者B",
+      "content": "这个想法很有价值，我建议我们可以这样实施。",
+      "timestamp": "讨论中"
+    },
+    {
+      "speaker": "参与者C",
+      "content": "我同意这个方案，我们可以开始执行了。",
+      "timestamp": "讨论中"
+    },
+    {
+      "speaker": "主持人",
+      "content": "好的，今天的会议就到这里，感谢大家的参与。",
+      "timestamp": "结束"
+    }
+  ]
+}
